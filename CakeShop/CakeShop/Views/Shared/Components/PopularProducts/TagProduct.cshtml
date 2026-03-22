@@ -1,0 +1,187 @@
+﻿@model IEnumerable<CakeShop.ModelsView.ChiTietHangHoaVM>
+@{
+    ViewData["Title"] = "TagProduct";
+}
+
+<div class="container">
+    <div class="row">
+        <div class="col-12">
+            <div class="popular-products-slides owl-carousel">
+                @foreach (var item in Model)
+                {
+                    <!-- Single Product -->
+                    <div class="single-product-wrapper">
+                        <!-- Product Image -->
+                        <div class="product-img">
+                            @if (item.HinhanhSps != null && item.HinhanhSps.Count() > 1)
+                            {
+                                var firstImage = item.HinhanhSps.FirstOrDefault();
+                                if (firstImage != null)
+                                {
+                                    <a asp-action="Detail" asp-controller="HangHoa" asp-route-id="@item.MaHh">
+                                        <img src="~/Hinh/HangHoa/@firstImage.HinhAnhPhu" alt="@item.TenHH" style="height: 15rem" />
+                                    </a>
+                                }
+                                <!-- Hover Thumb -->
+                                var secondImage = item.HinhanhSps.ElementAtOrDefault(1);
+                                if (secondImage != null)
+                                {
+                                    <a asp-action="Detail" asp-controller="HangHoa" asp-route-id="@item.MaHh">
+                                        <img class="hover-img" src="~/Hinh/HangHoa/@secondImage.HinhAnhPhu" alt="@item.TenHH" style="height: 15rem" />
+                                    </a>
+                                }
+                            }
+                            <!-- Favourite -->
+                            <div class="product-favourite">
+                                <a href="javascript:void(0);"
+                                   class="favme fa fa-heart btn-add-wishlist"
+                                   data-id="@item.MaHh"></a>
+                            </div>
+                        </div>
+                        <!-- Product Description -->
+                        <div class="product-description">
+                            <a asp-action="Detail" asp-controller="HangHoa" asp-route-id="@item.MaHh">
+                                <span>@item.TenLoai</span>
+                                <h6 style="height: 45px">@item.TenHH</h6>
+                            </a>
+
+                            @if (item.GiamGia != 0)
+                            {
+                                <h6 class="product-price mb-2">
+                                    @((item.DonGia - item.GiamGia).ToString("#,##0")) VNĐ
+                                    <span class="old-price" style="font-size: 14px">
+                                        ~ <strike>@item.DonGia.ToString("#,##0") VNĐ</strike>
+                                    </span>
+                                </h6>
+                            }
+                            else
+                            {
+                                <h6 class="product-price mb-2">@item.DonGia.ToString("#,##0") VNĐ</h6>
+                            }
+
+                            <!-- Hover Content -->
+                            <div class="hover-content">
+                                <!-- Add to Cart -->
+                                <div class="add-to-cart-btn">
+                                    <a asp-action="AddToCart" asp-controller="Cart" asp-route-id="@item.MaHh" class="btn essence-btn">Thêm vào giỏ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Xử lý nút yêu thích trên sản phẩm
+        $(document).ready(function() {
+            // Kiểm tra trạng thái yêu thích khi load trang
+            $('.btn-add-wishlist').each(function() {
+                var productId = $(this).data('id');
+                checkWishlistStatus(productId, $(this));
+            });
+
+            // Xử lý click yêu thích
+            $('.btn-add-wishlist').click(function(e) {
+                e.preventDefault();
+                var btn = $(this);
+                var productId = btn.data('id');
+
+                // Nếu chưa đăng nhập
+                @if (!User.Identity.IsAuthenticated)
+                {
+                        <text>
+                        window.location.href = '/KhachHang/DangNhap';
+                        return;
+                        </text>
+                }
+
+                toggleWishlist(productId, btn);
+            });
+        });
+
+        function checkWishlistStatus(productId, element) {
+            $.get('/Wishlist/Check?productId=' + productId, function(data) {
+                if (data.isLiked) {
+                    element.addClass('active');
+                    element.css('color', 'red');
+                } else {
+                    element.removeClass('active');
+                    element.css('color', '');
+                }
+            });
+        }
+
+        function toggleWishlist(productId, element) {
+            $.ajax({
+                url: '/Wishlist/Toggle',
+                type: 'POST',
+                data: { productId: productId },
+                success: function(data) {
+                    if (data.success) {
+                        // Thay đổi màu trái tim
+                        if (data.isLiked) {
+                            element.addClass('active');
+                            element.css('color', 'red');
+                        } else {
+                            element.removeClass('active');
+                            element.css('color', '');
+                        }
+
+                        // Cập nhật số lượng trên header
+                        updateWishlistBadge(data.count);
+
+                        // Hiển thị thông báo
+                        showNotification(data.message, 'success');
+                    } else {
+                        showNotification(data.message, 'error');
+                    }
+                }
+            });
+        }
+
+        function updateWishlistBadge(count) {
+            var badge = $('#wishlist-count');
+            if (count > 0) {
+                // Giới hạn hiển thị tối đa 99
+                var displayCount = count > 99 ? '99+' : count;
+                badge.text(displayCount).show();
+
+                // Thêm class large nếu số có 2-3 chữ số
+                if (count > 9) {
+                    badge.addClass('large');
+                } else {
+                    badge.removeClass('large');
+                }
+            } else {
+                badge.hide();
+            }
+        }
+
+        function showNotification(message, type) {
+            var alertClass = type === 'success' ? 'alert-success' : 'alert-danger';
+            var icon = type === 'success' ? '✓' : '✗';
+
+            var alertHtml = `
+                <div class="alert ${alertClass} alert-dismissible fade show position-fixed"
+                     style="top: 100px; right: 20px; z-index: 9999; min-width: 350px; max-width: 500px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"
+                     role="alert">
+                    <strong>${icon} Thông báo!</strong><br>
+                    ${message}
+                    <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+            `;
+
+            $('body').append(alertHtml);
+
+            setTimeout(function() {
+                $('.alert').fadeOut('slow');
+            }, 3000);
+        }
+    </script>
+}

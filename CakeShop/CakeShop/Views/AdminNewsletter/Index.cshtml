@@ -1,0 +1,54 @@
+﻿@model List<CakeShop.Models.NewsletterSubscriber>
+@{
+    ViewData["Title"] = "Quản lý Email Marketing";
+}
+
+<div class="container mt-5 pt-5">
+    <h2 class="mb-4">📧 Quản lý Email Marketing</h2>
+
+    <div class="row mb-4">
+        <div class="col-md-12">
+            <a asp-action="SendEmail" class="btn btn-primary">
+                <i class="fa fa-envelope"></i> Gửi Email Marketing
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <h5>Danh sách người đăng ký (@Model.Count người)</h5>
+        </div>
+        <div class="card-body">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Email</th>
+                        <th>Ngày đăng ký</th>
+                        <th>Trạng thái</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (int i = 0; i < Model.Count; i++)
+                    {
+                        <tr>
+                            <td>@(i + 1)</td>
+                            <td>@Model[i].Email</td>
+                            <td>@Model[i].NgayDangKy.ToString("dd/MM/yyyy HH:mm")</td>
+                            <td>
+                                @if (Model[i].IsActive)
+                                {
+                                    <span class="badge badge-success">Đang hoạt động</span>
+                                }
+                                else
+                                {
+                                    <span class="badge badge-secondary">Đã hủy</span>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

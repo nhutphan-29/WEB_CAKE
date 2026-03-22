@@ -1,0 +1,517 @@
+﻿@model IEnumerable<CakeShop.ModelsView.CartItem>
+@{
+    ViewData["Title"] = "Checkout";
+}
+
+<style>
+    .checkout-section {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 60px 0;
+    }
+    
+    .checkout-container {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        overflow: hidden;
+        animation: slideUp 0.6s ease-out;
+    }
+    
+    @@keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .checkout-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+    }
+    
+    .checkout-header h1 {
+        margin: 0;
+        font-size: 32px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+    
+    .form-section {
+        padding: 40px;
+    }
+    
+    .form-label {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 8px;
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    
+    .form-control {
+        border: 2px solid #e0e0e0;
+        border-radius: 10px;
+        padding: 12px 16px;
+        font-size: 15px;
+        transition: all 0.3s ease;
+    }
+    
+    .form-control:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        outline: none;
+    }
+    
+    .custom-checkbox {
+        background: #f8f9fa;
+        padding: 15px 20px;
+        border-radius: 10px;
+        border: 2px solid #e0e0e0;
+        transition: all 0.3s ease;
+    }
+    
+    .custom-checkbox:hover {
+        border-color: #667eea;
+        background: #f0f2ff;
+    }
+    
+    .custom-checkbox input:checked ~ label {
+        color: #667eea;
+        font-weight: 600;
+    }
+    
+    .payment-button {
+        border: none;
+        border-radius: 12px;
+        padding: 16px;
+        font-size: 15px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .payment-button::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 0;
+        height: 0;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.3);
+        transform: translate(-50%, -50%);
+        transition: width 0.6s, height 0.6s;
+    }
+    
+    .payment-button:hover::before {
+        width: 300px;
+        height: 300px;
+    }
+    
+    .btn-cod {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+    
+    .btn-cod:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        color: white;
+    }
+    
+    .btn-vnpay {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+    }
+    
+    .btn-vnpay:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(245, 87, 108, 0.4);
+        color: white;
+    }
+    
+    .order-summary {
+        background: #f8f9fa;
+        border-radius: 15px;
+        padding: 30px;
+        position: sticky;
+        top: 20px;
+    }
+    
+    .order-summary h3 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+        border-bottom: 3px solid #667eea;
+    }
+    
+    .product-item {
+        background: white;
+        border-radius: 12px;
+        padding: 15px;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        transition: all 0.3s ease;
+    }
+    
+    .product-item:hover {
+        transform: translateX(5px);
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+    
+    .product-img {
+        width: 80px;
+        height: 80px;
+        border-radius: 12px;
+        object-fit: cover;
+        border: 3px solid #f0f0f0;
+    }
+    
+    .product-details {
+        flex: 1;
+    }
+    
+    .product-name {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 5px;
+        font-size: 14px;
+    }
+    
+    .product-price {
+        color: #667eea;
+        font-weight: 700;
+        font-size: 16px;
+    }
+    
+    .product-quantity {
+        color: #888;
+        font-size: 13px;
+    }
+    
+    .summary-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    
+    .summary-row.total {
+        border-bottom: none;
+        border-top: 3px solid #667eea;
+        margin-top: 15px;
+        padding-top: 20px;
+        font-size: 20px;
+        font-weight: 700;
+        color: #667eea;
+    }
+    
+    .shipping-options {
+        background: white;
+        border-radius: 12px;
+        padding: 20px;
+        margin-top: 20px;
+    }
+    
+    .shipping-option {
+        padding: 12px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+    }
+    
+    .shipping-option:hover {
+        background: #f0f2ff;
+    }
+    
+    #paypal-button-container {
+        margin-top: 15px;
+    }
+    
+    .form-item {
+        margin-bottom: 20px;
+        animation: fadeIn 0.5s ease-out;
+    }
+    
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .delivery-info {
+        transition: all 0.4s ease;
+    }
+    
+    .d-none {
+        display: none !important;
+        opacity: 0;
+    }
+    
+    textarea.form-control {
+        resize: vertical;
+        min-height: 120px;
+    }
+    
+    .badge-quantity {
+        background: #667eea;
+        color: white;
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+</style>
+
+<!-- ##### Checkout Area Start ##### -->
+<div class="checkout-section">
+    <div class="container">
+        <div class="checkout-container">
+            <div class="checkout-header">
+                <h1>🛒 Thanh Toán Đơn Hàng</h1>
+                <p style="margin: 10px 0 0 0; opacity: 0.9;">Hoàn tất đơn hàng của bạn</p>
+            </div>
+            
+            <form id="checkoutForm" asp-action="Checkout" asp-controller="Cart" method="post">
+                <div class="row g-0">
+                    <div class="col-lg-7">
+                        <div class="form-section">
+                            <h3 style="color: #667eea; font-weight: 700; margin-bottom: 25px;">
+                                📋 Thông Tin Giao Hàng
+                            </h3>
+                            
+                            <div class="form-check custom-checkbox mb-4">
+                                <input type="checkbox" name="GiongKhachHang" class="form-check-input" id="GiongKhachHang" value="false">
+                                <label class="form-check-label" for="GiongKhachHang" style="font-weight: 600;">
+                                    ✨ Sử dụng thông tin mặc định
+                                </label>
+                            </div>
+                            
+                            <div class="form-item delivery-info">
+                                <label class="form-label">👤 Người nhận hàng <sup style="color: #f5576c;">*</sup></label>
+                                <input type="text" id="HoTen" name="HoTen" class="form-control" placeholder="Nhập họ và tên">
+                            </div>
+                            
+                            <div class="form-item delivery-info">
+                                <label class="form-label">📍 Địa chỉ nhận hàng <sup style="color: #f5576c;">*</sup></label>
+                                <input type="text" id="DiaChi" name="DiaChi" class="form-control" placeholder="123 Lê Lợi, Quận 1">
+                            </div>
+                            
+                            <div class="form-item delivery-info">
+                                <label class="form-label">📞 Điện thoại <sup style="color: #f5576c;">*</sup></label>
+                                <input type="text" id="DienThoai" name="DienThoai" class="form-control" placeholder="0123 456 789">
+                            </div>
+                            
+                            <div class="form-item">
+                                <label class="form-label">💬 Ghi chú</label>
+                                <textarea name="GhiChu" id="GhiChu" class="form-control" placeholder="Thêm ghi chú cho đơn hàng (không bắt buộc)"></textarea>
+                            </div>
+                            
+                            <h3 style="color: #667eea; font-weight: 700; margin: 35px 0 20px 0;">
+                                💳 Phương Thức Thanh Toán
+                            </h3>
+                            
+                            <button type="submit" name="payment" value="Thanh toán tiền mặt COD"
+                                    class="payment-button btn-cod w-100 mb-3">
+                                💵 Thanh Toán Khi Nhận Hàng (COD)
+                            </button>
+
+                            <button type="submit" name="payment" value="Thanh toán trực tuyến VNPay"
+                                    class="payment-button btn-vnpay w-100 mb-3">
+                                🏦 Thanh Toán Qua VNPay
+                            </button>
+
+                            <div id="paypal-button-container"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-5" style="background: #f8f9fa; padding: 40px;">
+                        <div class="order-summary">
+                            <h3>📦 Đơn Hàng Của Bạn</h3>
+                            
+                            @foreach (var item in Model)
+                            {
+                                <div class="product-item">
+                                    <img src="~/Hinh/HangHoa/@item.Hinh" class="product-img" alt="@item.TenHH">
+                                    <div class="product-details">
+                                        <div class="product-name">@item.TenHH</div>
+                                        <div class="product-quantity">Số lượng: <span class="badge-quantity">@item.SoLuong</span></div>
+                                        <div class="product-price">$@item.ThanhTien.ToString("#,##0.00")</div>
+                                    </div>
+                                </div>
+                            }
+                            
+                            <div class="summary-row">
+                                <span style="font-weight: 600;">Tạm tính:</span>
+                                <span style="font-weight: 600;">$@Model.Sum(p => p.ThanhTien).ToString("#,##0.00")</span>
+                            </div>
+                            
+                            <div class="shipping-options">
+                                <div style="font-weight: 600; margin-bottom: 12px; color: #667eea;">🚚 Phương thức vận chuyển:</div>
+                                <div class="form-check shipping-option">
+                                    <input type="radio" class="form-check-input" id="Shipping-1" name="Shipping" value="Free" checked>
+                                    <label class="form-check-label" for="Shipping-1">
+                                        <strong>Miễn phí vận chuyển</strong>
+                                        <div style="font-size: 12px; color: #888;">Giao hàng tiêu chuẩn 3-5 ngày</div>
+                                    </label>
+                                </div>
+                                <div class="form-check shipping-option">
+                                    <input type="radio" class="form-check-input" id="Shipping-2" name="Shipping" value="Express">
+                                    <label class="form-check-label" for="Shipping-2">
+                                        <strong>Giao hàng nhanh</strong> - $5.00
+                                        <div style="font-size: 12px; color: #888;">Giao hàng trong 1-2 ngày</div>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="summary-row total">
+                                <span>TỔNG CỘNG:</span>
+                                <span>$@Model.Sum(p => p.ThanhTien).ToString("#,##0.00")</span>
+                            </div>
+                            
+                            <div style="margin-top: 25px; padding: 15px; background: #e8f4fd; border-radius: 10px; border-left: 4px solid #667eea;">
+                                <div style="font-size: 13px; color: #555;">
+                                    <strong style="color: #667eea;">🔒 Thanh toán an toàn</strong><br>
+                                    Thông tin của bạn được bảo mật tuyệt đối
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<!-- ##### Checkout Area End ##### -->
+
+@section Scripts {
+    <script src="https://www.paypal.com/sdk/js?client-id=@ViewBag.PaypalClientid&currency=USD"></script>
+    <script>
+        $(document).ready(function () {
+            // Xử lý checkbox sử dụng thông tin mặc định với animation
+            $("#GiongKhachHang").change(function () {
+                if ($(this).prop("checked")) {
+                    $(this).val(true);
+                    $(".delivery-info").fadeOut(300);
+                } else {
+                    $(this).val(false);
+                    $(".delivery-info").fadeIn(300);
+                }
+            });
+
+            // Xử lý PayPal Button
+            paypal.Buttons({
+                style: {
+                    layout: 'vertical',
+                    color: 'blue',
+                    shape: 'rect',
+                    label: 'paypal',
+                    height: 55
+                },
+                
+                createOrder: function(data, actions) {
+                    var giongKhachHang = $("#GiongKhachHang").prop("checked");
+                    
+                    if (!giongKhachHang) {
+                        var hoTen = $("#HoTen").val().trim();
+                        var diaChi = $("#DiaChi").val().trim();
+                        var dienThoai = $("#DienThoai").val().trim();
+                        
+                        if (!hoTen || !diaChi || !dienThoai) {
+                            alert("⚠️ Vui lòng điền đầy đủ thông tin giao hàng hoặc chọn 'Sử dụng thông tin mặc định'!");
+                            return;
+                        }
+                    }
+
+                    return fetch("/Cart/create-Paypal-order", {
+                        method: "POST",
+                        headers: { 'Content-Type': 'application/json' }
+                    })
+                    .then(function(response) {
+                        if (!response.ok) {
+                            return response.json().then(error => {
+                                throw new Error(error.message || 'Lỗi khi tạo đơn hàng PayPal');
+                            });
+                        }
+                        return response.json();
+                    })
+                    .then(function(order) {
+                        console.log('Order created:', order);
+                        return order.id;
+                    })
+                    .catch(function(error) {
+                        console.error('Error:', error);
+                        alert('❌ Lỗi: ' + error.message);
+                        throw error;
+                    });
+                },
+
+                onApprove: function(data, actions) {
+                    console.log('Payment approved, order ID:', data.orderID);
+                    
+                    var checkoutData = {
+                        hoTen: $("#HoTen").val(),
+                        diaChi: $("#DiaChi").val(),
+                        dienThoai: $("#DienThoai").val(),
+                        ghiChu: $("#GhiChu").val(),
+                        giongKhachHang: $("#GiongKhachHang").prop("checked")
+                    };
+                    
+                    return fetch(`/Cart/capture-Paypal-order?orderID=${data.orderID}`, {
+                        method: "POST",
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(checkoutData)
+                    })
+                    .then(function(response) {
+                        if (!response.ok) {
+                            return response.json().then(error => {
+                                throw new Error(error.message || 'Lỗi khi xử lý thanh toán');
+                            });
+                        }
+                        return response.json();
+                    })
+                    .then(function(details) {
+                        console.log('Payment captured:', details);
+                        window.location.href = "/Cart/PaymentSuccess";
+                    })
+                    .catch(function(error) {
+                        console.error('Error:', error);
+                        alert('❌ Lỗi khi xử lý thanh toán: ' + error.message);
+                        window.location.href = "/Cart/PaymentFail";
+                    });
+                },
+
+                onCancel: function(data) {
+                    console.log('Payment cancelled');
+                    alert('ℹ️ Bạn đã hủy thanh toán PayPal');
+                },
+
+                onError: function(err) {
+                    console.error('PayPal error:', err);
+                    alert('❌ Có lỗi xảy ra với PayPal. Vui lòng thử lại!');
+                }
+            }).render('#paypal-button-container');
+        });
+    </script>
+}

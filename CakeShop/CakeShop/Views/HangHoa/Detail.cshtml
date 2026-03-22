@@ -1,0 +1,461 @@
+﻿@model CakeShop.ModelsView.ChiTietHangHoaVM
+@using Web.Helpers
+@{
+    // ========== SEO FIXES ==========
+    ViewData["Title"] = $"{Model.TenHH} - Bánh {Model.TenLoai} chất lượng cao | Essence Bakery";
+
+    // Meta description (dài 120-160 ký tự)
+    var metaDescription = $"{Model.MoTaNgan}. {Model.ChiTiet?.Substring(0, Math.Min(120, Model.ChiTiet?.Length ?? 0))}...";
+
+    // Tạo slug từ tên sản phẩm
+    var productSlug = !string.IsNullOrEmpty(Model.Slug) ? Model.Slug : SlugHelper.GenerateSlug(Model.TenHH);
+
+    // URL canonical với slug (dùng Ngrok URL khi test)
+    var ngrokUrl = "https://monadically-poetless-teaha.ngrok-free.dev"; // Thay bằng URL Ngrok thực tế
+    var isDevelopment = Context.Request.Host.Host.Contains("localhost");
+    var baseUrl = isDevelopment ? ngrokUrl : $"{Context.Request.Scheme}://{Context.Request.Host}";
+
+    var canonicalUrl = $"{baseUrl}/san-pham/{productSlug}";
+    var absoluteImageUrl = $"{baseUrl}/Hinh/HangHoa/{Model.Hinh}";
+    var absolutePageUrl = canonicalUrl;
+}
+
+@section Header {
+    <!-- ========== SEO META TAGS ========== -->
+    <meta name="description" content="@metaDescription">
+    <meta name="keywords" content="@Model.TenHH, bánh @Model.TenLoai, mua bánh online, Essence bakery">
+    <link rel="canonical" href="@canonicalUrl">
+
+    <!-- ========== FACEBOOK OG TAGS ========== -->
+    <meta property="og:type" content="product">
+    <meta property="og:url" content="@canonicalUrl">
+    <meta property="og:title" content="@Model.TenHH - Essence Bakery">
+    <meta property="og:description" content="@Model.MoTaNgan">
+    <meta property="og:image" content="@absoluteImageUrl">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="product:price:amount" content="@((Model.DonGia - Model.GiamGia).ToString())">
+    <meta property="product:price:currency" content="VND">
+
+    <!-- ========== TWITTER CARD ========== -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="@canonicalUrl">
+    <meta property="twitter:title" content="@Model.TenHH - Essence Bakery">
+    <meta property="twitter:description" content="@Model.MoTaNgan">
+    <meta property="twitter:image" content="@absoluteImageUrl">
+
+    <!-- ========== STRUCTURED DATA (JSON-LD) ========== -->
+    <script type="application/ld+json">
+        {
+          "@@context": "https://schema.org",
+          "@@type": "Product",
+          "name": "@Model.TenHH",
+          "description": "@Model.MoTaNgan",
+          "image": "@absoluteImageUrl",
+          "brand": {
+            "@@type": "Brand",
+            "name": "Essence"
+          },
+          "offers": {
+            "@@type": "Offer",
+            "url": "@canonicalUrl",
+            "priceCurrency": "VND",
+            "price": "@((Model.DonGia - Model.GiamGia).ToString())",
+            "availability": "https://schema.org/InStock",
+            "seller": {
+              "@@type": "Organization",
+              "name": "Essence Bakery"
+            }
+          },
+          "aggregateRating": {
+            "@@type": "AggregateRating",
+            "ratingValue": "5",
+            "reviewCount": "1"
+          }
+        }
+    </script>
+}
+<!-- Single Product Start -->
+<div class="single_product_details_area d-flex container-fluid pt-5 mt-5">
+    <div class="container py-5">
+        <div class="row g-4 mb-5">
+            <div class="col-lg-8 col-xl-9">
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="product_thumbnail_slides owl-carousel">
+                            @if (Model.HinhanhSps == null || !Model.HinhanhSps.Any())
+                            {
+                                <img src="~/Hinh/HangHoa/@Model.Hinh" alt="@Model.TenHH">
+                                <img src="~/Hinh/HangHoa/@Model.Hinh" alt="@Model.TenHH">
+                                <img src="~/Hinh/HangHoa/@Model.Hinh" alt="@Model.TenHH">
+                            }
+                            else
+                            {
+                                var count = Model.HinhanhSps.Count;
+                                if (count == 1)
+                                {
+                                    <img src="~/Hinh/HangHoa/@Model.Hinh" alt="@Model.TenHH">
+                                    <img src="~/Hinh/HangHoa/@Model.Hinh" alt="@Model.TenHH">
+                                    <img src="~/Hinh/HangHoa/@Model.Hinh" alt="@Model.TenHH">
+                                }
+                                @foreach (var hinhanh in Model.HinhanhSps)
+                                {
+                                    <img src="~/Hinh/HangHoa/@hinhanh.HinhAnhPhu" alt="@Model.TenHH">
+                                }
+                            }
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h1 class="fw-bold mb-3" style="color: black">@Model.TenHH - Bánh @Model.TenLoai chất lượng cao</h1>
+                        <p class="mb-3">Loại: @Model.TenLoai</p>
+                        <p class="mb-3">Loại: @Model.TenLoai</p>
+                        @if (Model.GiamGia != 0)
+                        {
+                            <h5 class="fw-bold mb-3">
+                                @((Model.DonGia - Model.GiamGia).ToString("#,##0")) VNĐ
+                            </h5>
+                        }
+                        else
+                        {
+                            <h5 class="fw-bold mb-3">
+                                @(Model.DonGia.ToString("#,##0")) VNĐ
+                            </h5>
+                        }
+                        <div class="d-flex mb-4">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                        </div>
+                        <b class="mt-2">Kích thước: @Model.MoTaNgan</b>
+                        <!-- Cart & Favourite Box -->
+                        <div class="cart-fav-box mt-2">
+                            <form asp-action="AddToCart" asp-controller="Cart" asp-route-id="@Model.MaHh" class="cart-form clearfix">
+                                <div class="input-group-btn mb-3"><b>Số lượng</b></div>
+                                <div class="input-group quantity mb-5 d-flex  align-items-center" style="width: 100px">
+                                    <div class="input-group-btn">
+                                        <button class="btn btn-sm btn-minus rounded-circle bg-light border" type="button">
+                                            <i class="fa fa-minus"></i>
+                                        </button>
+                                    </div>
+                                    <input type="text"
+                                           class="form-control form-control-sm text-center border-0"
+                                           value="1"
+                                           name="quantity" />
+                                    <div class="input-group-btn">
+                                        <button class="btn btn-sm btn-plus rounded-circle bg-light border" type="button">
+                                            <i class="fa fa-plus"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="cart-fav-box d-flex align-items-center">
+                                    <!-- Cart -->
+                                    <button type="submit"
+                                            class="btn essence-btn">
+                                        Thêm vào giỏ
+                                    </button>
+                                    <!--Phần Facebook-->
+                                    <a href="https://www.facebook.com/sharer/sharer.php?u=@System.Net.WebUtility.UrlEncode(canonicalUrl)"
+                                       target="_blank"
+                                       class="btn btn-primary ms-2 d-flex align-items-center justify-content-center"
+                                       style="height: 50px; width: 50px; border-radius: 5px; background-color: #1877F2; border: none;">
+                                        <i class="fa fa-facebook" style="color: white; font-size: 20px;"></i>
+                                    </a>
+                                    <!--Phần yêu thích-->
+                                    <a href="javascript:void(0);"
+                                       class="btn btn-light ms-2 d-flex align-items-center justify-content-center btn-wishlist"
+                                       data-id="@Model.MaHh"
+                                       style="height: 50px; width: 50px; border-radius: 5px; border: 1px solid #ebebeb; background-color: #f8f9fa;">
+                                        <i class="fa fa-heart-o" style="font-size: 20px; color: #ff0000;"></i>
+                                    </a>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-lg-12">
+                        <nav>
+                            <div class="nav nav-tabs mb-3">
+                                <button class="nav-link active border-white border-bottom-0"
+                                        type="button"
+                                        role="tab"
+                                        id="nav-about-tab"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#nav-about"
+                                        aria-controls="nav-about"
+                                        aria-selected="true">
+                                    Thông tin sản phẩm
+                                </button>
+                            
+                            </div>
+                        </nav>
+                        <div class="tab-content mb-5">
+                            <div class="tab-pane active"
+                                 id="nav-about"
+                                 role="tabpanel"
+                                 aria-labelledby="nav-about-tab">
+                                <h4 class="mb-30">Chi tiết sản phẩm</h4>
+                                <div class="d-flex" style="font-size:18px">
+                                    <div class="row g-4">
+                                        <div class="col-lg-3">Danh Mục</div>
+                                        <div class="col-lg-9">
+                                            <a asp-action="Index" asp-controller="Home" style="font-size:16px">Essence</a>
+                                            >
+                                            <a asp-action="Index" asp-controller="HangHoa" asp-route-loai="@Model.MaLoai" style="font-size:16px">@Model.TenLoai</a>
+                                            >
+                                            <a asp-action="Detail" asp-controller="HangHoa" asp-route-slug="@productSlug" style="font-size:16px">@Model.TenHH</a>
+                                        </div>
+                                        <div class="col-lg-3">Số lượng hàng khuyến mãi</div>
+                                        <div class="col-lg-9">2000</div>
+                                        <div class="col-lg-3">Số sản phẩm còn lại</div>
+                                        <div class="col-lg-9">@Model.SoLuongTon</div>
+                                        <div class="col-lg-3">Nhà sản xuất</div>
+                                        <div class="col-lg-9">Essence</div>
+                                        <div class="col-lg-3">Gửi từ</div>
+                                        <div class="col-lg-9">Hồ Chí Minh</div>
+                                    </div>
+                                </div>
+                                <h4 class="mb-30 mt-30">Mô tả sản phẩm</h4>
+                                <p>
+                                    @Model.ChiTiet
+                                </p>
+                            </div>
+                            <div class="tab-pane"
+                                 id="nav-mission"
+                                 role="tabpanel"
+                                 aria-labelledby="nav-mission-tab">
+                                <div class="d-flex">
+                                    <img src="~/img/bg-img/bg-4.jpg"
+                                         class="img-fluid rounded-circle p-3"
+                                         style="width: 100px; height: 100px"
+                                         alt="" />
+                                    <div class="">
+                                        <p class="mb-2" style="font-size: 14px">
+                                            Ngày 3, Tháng 7, 2024
+                                        </p>
+                                        <div class="d-flex justify-content-between">
+                                            <h5>Đạt G</h5>
+                                            <div class="d-flex mb-3">
+                                                <i class="fa fa-star"></i>
+                                                <i class="fa fa-star"></i>
+                                                <i class="fa fa-star"></i>
+                                                <i class="fa fa-star"></i>
+                                                <i class="fa fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <p class="text-dark">
+                                            Sản phẩm mang chất lượng rất tốt, giá cả phải chăng, mua hàng nhanh chóng tiện lợi, giá rẻ hơn chỗ khác, nên mua tại cửa hàng này nha mọi người. Tôi ủng hộ shop 5 sao.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="d-flex">
+                                    <img src="~/img/bg-img/bg-4.jpg"
+                                         class="img-fluid rounded-circle p-3"
+                                         style="width: 100px; height: 100px"
+                                         alt="" />
+                                    <div class="">
+                                        <p class="mb-2" style="font-size: 14px">
+                                            Ngày 11, Tháng 7, 2024
+                                        </p>
+                                        <div class="d-flex justify-content-between">
+                                            <h5>Trịnh Trần Phương Tuấn</h5>
+                                            <div class="d-flex mb-3">
+                                                <i class="fa fa-star"></i>
+                                                <i class="fa fa-star"></i>
+                                                <i class="fa fa-star"></i>
+                                                <i class="fa fa-star"></i>
+                                                <i class="fa fa-star text-secondary"></i>
+                                            </div>
+                                        </div>
+                                        <p class="text-dark">
+                                            Giao hàng nhanh, thân thiện, đúng sản phẩm và đóng gói cẩn thận. Săn sale nên giá rất rẻ mọi người có thể tham khảo để mua ạ.
+                                        </p>
+                                    </div>
+                                </div>
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-xl-3">
+                <div class="row g-4 fruite">
+                    <div class="col-lg-12">
+                        @await Html.PartialAsync("_TimKiemPanel")
+                        <div class="mb-2"></div>
+                        @await Component.InvokeAsync("MenuLoai")
+                    </div>
+                    <div class="col-lg-12">
+                        <h4 class="mb-4">Các sản phẩm khác</h4>
+                        <div class="d-flex align-items-center justify-content-start mb-2">
+                            <div class="rounded" style="width: 100px; height: 100px">
+                                <img src="~/img/bg-img/bg-1.jpg"
+                                     class="img-fluid rounded"
+                                     alt="Image" />
+                            </div>
+                            <div class="mx-2">
+                                <h6 class="mb-2">Bánh sinh nhật</h6>
+                                <div class="d-flex mb-2">
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star text-secondary"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-start mb-2">
+                            <div class="rounded" style="width: 100px; height: 100px">
+                                <img src="~/img/bg-img/bg-2.jpg"
+                                     class="~/img-fluid rounded"
+                                     alt="Image" />
+                            </div>
+                            <div class="mx-2">
+                                <h6 class="mb-2">Bánh ngọt</h6>
+                                <div class="d-flex mb-2">
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star text-secondary"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-start mb-2">
+                            <div class="rounded" style="width: 100px; height: 100px">
+                                <img src="~/img/bg-img/bg-3.jpg"
+                                     class="img-fluid rounded"
+                                     alt="Image" />
+                            </div>
+                            <div class="mx-2">
+                                <h6 class="mb-2">Bánh pháp</h6>
+                                <div class="d-flex mb-2">
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star text-secondary"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-start mb-2">
+                            <div class="rounded" style="width: 100px; height: 100px">
+                                <img src="~/img/bg-img/bg-4.jpg"
+                                     class="img-fluid rounded"
+                                     alt="Image" />
+                            </div>
+                            <div class="mx-2">
+                                <h6 class="mb-2">Bánh kem anime</h6>
+                                <div class="d-flex mb-2">
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star text-secondary"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-start mb-2">
+                            <div class="rounded" style="width: 100px; height: 100px">
+                                <img src="~/img/bg-img/bg-5.jpg"
+                                     class="img-fluid rounded"
+                                     alt="Image" />
+                            </div>
+                            <div class="mx-2">
+                                <h6 class="mb-2">Bánh mặn</h6>
+                                <div class="d-flex mb-2">
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star text-secondary"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-start mb-2">
+                            <div class="rounded" style="width: 100px; height: 100px">
+                                <img src="~/img/bg-img/bg-6.jpg"
+                                     class="img-fluid rounded"
+                                     alt="Image" />
+                            </div>
+                            <div class="mx-2">
+                                <h6 class="mb-2">Bánh kem kỷ niệm</h6>
+                                <div class="d-flex mb-2">
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star "></i>
+                                    <i class="fa fa-star text-secondary"></i>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-center my-4">
+                            <a asp-action="Index" asp-controller="HangHoa" class="btn border border-secondary px-4 py-3 rounded-pill text-primary w-100" style="height:60px">
+                                Xem thêm
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h1 class="fw-bold mb-2">Các sản phẩm tương tự</h1>
+        @await Component.InvokeAsync("PopularProducts")
+    </div>
+</div>
+<!-- Single Product End -->
+@section Scripts {
+    <script>
+        // Product Quantity
+        $('.quantity button').on('click', function () {
+            var button = $(this);
+            var oldValue = button.parent().parent().find('input').val();
+            if (button.hasClass('btn-plus')) {
+                var newVal = parseFloat(oldValue) + 1;
+            } else {
+                if (oldValue > 1) {
+                    var newVal = parseFloat(oldValue) - 1;
+                } else {
+                    newVal = 1;
+                }
+            }
+            button.parent().parent().find('input').val(newVal);
+        });
+        $('.quantity input').on('input change', function () {
+            var value = $(this).val();
+            if (value <= 0) {
+                $(this).val(1);
+            }
+        });
+        // Wishlist Button Click
+                $('.btn-wishlist').on('click', function (e) {
+            e.preventDefault();
+            var button = $(this);
+            var productId = button.data('id');
+
+            $.ajax({
+                url: '/Wishlist/index', // Đường dẫn tới Action trong WishlistController
+                type: 'POST',
+                data: { productId: productId },
+                success: function (response) {
+                    if (response.success) {
+                        // Thay đổi icon dựa trên trạng thái (isLiked)
+                        if (response.isLiked) {
+                            button.find('i').removeClass('fa-heart-o').addClass('fa-heart');
+                        } else {
+                            button.find('i').removeClass('fa-heart').addClass('fa-heart-o');
+                        }
+                        // Hiển thị thông báo (Có thể dùng Toastr để đẹp hơn)
+                        alert(response.message);
+                    } else {
+                        // Nếu chưa đăng nhập, chuyển hướng đến trang đăng nhập
+                        window.location.href = "/KhachHang/DangNhap";
+                    }
+                },
+                error: function () {
+                    alert("Đã có lỗi xảy ra. Vui lòng thử lại.");
+                }
+            });
+        });
+    </script>
+}

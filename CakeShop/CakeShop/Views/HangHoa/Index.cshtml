@@ -1,0 +1,26 @@
+﻿@model IEnumerable<CakeShop.ModelsView.HangHoaVM>
+@{
+    ViewData["Title"] = "Bánh kem sinh nhật – Bánh kem cao cấp | Essence Cake";
+    ViewData["Description"] = "Danh sách bánh kem sinh nhật, bánh kem tươi ngon, giao nhanh trong ngày tại Essence Cake.";
+   Layout = "_DanhSachHangHoa";
+}
+<!-- Single Page Header start -->
+@section BreadCum
+{
+    <div class="breadcumb_area bg-img"
+         style="background-image: url(img/bg-img/breadcumb.jpg)">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12">
+                    <div class="page-title text-center">
+                        <h1>Bánh kem – Danh sách sản phẩm</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<!-- Cake shop Start-->
+@await Html.PartialAsync("ProductItem", Model)
+<!-- Cake Shop End-->

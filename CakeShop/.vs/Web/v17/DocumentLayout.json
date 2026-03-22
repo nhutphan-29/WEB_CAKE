@@ -1,0 +1,1340 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\services\\gmailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\services\\gmailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\data\\cakeshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\data\\cakeshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\data\\hanghoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\data\\hanghoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\modelsview\\hanghoavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\modelsview\\hanghoavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\controllers\\hanghoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\controllers\\hanghoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\hanghoa\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\hanghoa\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\helpers\\slughelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\helpers\\slughelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\controllers\\adminnewslettercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\controllers\\adminnewslettercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\controllers\\newslettercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\controllers\\newslettercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\helpers\\dataencryptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\helpers\\dataencryptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\helpers\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\helpers\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\helpers\\vnpaylibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\helpers\\vnpaylibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\helpers\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\helpers\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\helpers\\myutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\helpers\\myutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\helpers\\mysetting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\viewcomponents\\cartviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\viewcomponents\\cartviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\viewcomponents\\menuloaiviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\viewcomponents\\menuloaiviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\viewcomponents\\popularproductsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\viewcomponents\\popularproductsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\shared\\_layoutcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\shared\\_layoutcustomer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\shared\\components\\popularproducts\\tagproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\shared\\components\\popularproducts\\tagproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\shared\\components\\menuloai\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\shared\\components\\menuloai\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\shared\\components\\cart\\cartpanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\shared\\components\\cart\\cartpanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\hanghoa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\hanghoa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\helpers\\paypalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\helpers\\paypalclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\shared\\_timkiempanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\shared\\_timkiempanel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\shared\\_noidungtrangchu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\shared\\_noidungtrangchu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\shared\\_danhsachhanghoa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\shared\\_danhsachhanghoa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\home\\thongbao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\home\\thongbao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\home\\quality.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\home\\quality.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\home\\pagenotfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\home\\pagenotfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\home\\guide.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\home\\guide.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\home\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\home\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\hanghoa\\productitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\hanghoa\\productitem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\hanghoa\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\hanghoa\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\cart\\paymentfail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\cart\\paymentfail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\cart\\historybill.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\cart\\historybill.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\adminnewsletter\\sendemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\adminnewsletter\\sendemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\adminnewsletter\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\adminnewsletter\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\data\\yeuthich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\data\\yeuthich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\data\\chude.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\data\\chude.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\modelsview\\vnpaymentresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\modelsview\\vnpaymentresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\modelsview\\thaydoithongtinvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\modelsview\\thaydoithongtinvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\modelsview\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\modelsview\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\modelsview\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\modelsview\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\modelsview\\cartmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\modelsview\\cartmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\modelsview\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\modelsview\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\modelsview\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\modelsview\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\modelsview\\menuloaivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\modelsview\\menuloaivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\models\\newslettersubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\models\\newslettersubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\migrations\\20260103095918_addnewslettersubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\migrations\\20260103095918_addnewslettersubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\views\\khachhang\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\views\\khachhang\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\services\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\services\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\data\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\data\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\areas\\admin\\views\\chitiethoadon\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\areas\\admin\\views\\chitiethoadon\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.307\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\areas\\admin\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\areas\\admin\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\areas\\admin\\views\\admin\\thongbao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\areas\\admin\\views\\admin\\thongbao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\areas\\admin\\views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\areas\\admin\\views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\areas\\admin\\data\\adminloginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\areas\\admin\\data\\adminloginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\areas\\admin\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\areas\\admin\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|e:\\cakeshop-20260322t065849z-3-001\\cakeshop\\cakeshop\\areas\\admin\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C694DDF-501C-41C3-BFA3-AF77221ED556}|CakeShop\\Web.csproj|solutionrelative:cakeshop\\areas\\admin\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 287,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Program.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Program.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Program.cs",
+              "RelativeToolTip": "CakeShop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:30:56.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\appsettings.json",
+              "RelativeDocumentMoniker": "CakeShop\\appsettings.json",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\appsettings.json",
+              "RelativeToolTip": "CakeShop\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-21T09:20:30.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GmailHelper.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Services\\GmailHelper.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Services\\GmailHelper.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Services\\GmailHelper.cs",
+              "RelativeToolTip": "CakeShop\\Services\\GmailHelper.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T05:38:29.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CakeshopContext.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\CakeshopContext.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Data\\CakeshopContext.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\CakeshopContext.cs",
+              "RelativeToolTip": "CakeShop\\Data\\CakeshopContext.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAANcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T15:01:13.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\CartController.cs",
+              "RelativeToolTip": "CakeShop\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAowC8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T02:39:09.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HangHoa.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\HangHoa.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Data\\HangHoa.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\HangHoa.cs",
+              "RelativeToolTip": "CakeShop\\Data\\HangHoa.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:43:39.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HangHoaVM.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\HangHoaVM.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ModelsView\\HangHoaVM.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\HangHoaVM.cs",
+              "RelativeToolTip": "CakeShop\\ModelsView\\HangHoaVM.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAADwv2MAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T10:38:11.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HangHoaController.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\HangHoaController.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Controllers\\HangHoaController.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\HangHoaController.cs",
+              "RelativeToolTip": "CakeShop\\Controllers\\HangHoaController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAHkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T10:39:44.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\HangHoa\\Detail.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\HangHoa\\Detail.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\HangHoa\\Detail.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\HangHoa\\Detail.cshtml",
+              "ViewState": "AgIAAKIBAAAAAAAAAAAAAM0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:55:03.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SlugHelper.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\SlugHelper.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Helpers\\SlugHelper.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\SlugHelper.cs",
+              "RelativeToolTip": "CakeShop\\Helpers\\SlugHelper.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:24:40.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KhachHangController.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\KhachHangController.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Controllers\\KhachHangController.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\KhachHangController.cs",
+              "RelativeToolTip": "CakeShop\\Controllers\\KhachHangController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T21:07:11.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CakeShop\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T21:07:08.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NewsletterController.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\NewsletterController.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Controllers\\NewsletterController.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\NewsletterController.cs",
+              "RelativeToolTip": "CakeShop\\Controllers\\NewsletterController.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:59:50.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DataEncryptionExtensions.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\DataEncryptionExtensions.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Helpers\\DataEncryptionExtensions.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\DataEncryptionExtensions.cs",
+              "RelativeToolTip": "CakeShop\\Helpers\\DataEncryptionExtensions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T21:47:59.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminNewsletterController.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\AdminNewsletterController.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Controllers\\AdminNewsletterController.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\AdminNewsletterController.cs",
+              "RelativeToolTip": "CakeShop\\Controllers\\AdminNewsletterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:49:42.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Helpers\\AutoMapperProfile.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\AutoMapperProfile.cs",
+              "RelativeToolTip": "CakeShop\\Helpers\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:09:45.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VnPayLibrary.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\VnPayLibrary.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Helpers\\VnPayLibrary.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\VnPayLibrary.cs",
+              "RelativeToolTip": "CakeShop\\Helpers\\VnPayLibrary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:44:59.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Helpers\\SessionExtensions.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\SessionExtensions.cs",
+              "RelativeToolTip": "CakeShop\\Helpers\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T21:41:37.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyUtil.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\MyUtil.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Helpers\\MyUtil.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\MyUtil.cs",
+              "RelativeToolTip": "CakeShop\\Helpers\\MyUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T10:40:20.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MySetting.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\MySetting.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Helpers\\MySetting.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\MySetting.cs",
+              "RelativeToolTip": "CakeShop\\Helpers\\MySetting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T15:33:48.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartViewComponent.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ViewComponents\\CartViewComponent.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ViewComponents\\CartViewComponent.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ViewComponents\\CartViewComponent.cs",
+              "RelativeToolTip": "CakeShop\\ViewComponents\\CartViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T21:42:00.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MenuLoaiViewComponent.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ViewComponents\\MenuLoaiViewComponent.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ViewComponents\\MenuLoaiViewComponent.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ViewComponents\\MenuLoaiViewComponent.cs",
+              "RelativeToolTip": "CakeShop\\ViewComponents\\MenuLoaiViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T21:42:03.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PopularProductsViewComponent.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ViewComponents\\PopularProductsViewComponent.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ViewComponents\\PopularProductsViewComponent.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ViewComponents\\PopularProductsViewComponent.cs",
+              "RelativeToolTip": "CakeShop\\ViewComponents\\PopularProductsViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T21:42:05.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:14:52.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "WishlistController.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\WishlistController.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Controllers\\WishlistController.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Controllers\\WishlistController.cs",
+              "RelativeToolTip": "CakeShop\\Controllers\\WishlistController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:01:03.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_LayoutCustomer.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Shared\\_LayoutCustomer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T02:10:10.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CartPanel.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\Components\\Cart\\CartPanel.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Shared\\Components\\Cart\\CartPanel.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\Components\\Cart\\CartPanel.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Shared\\Components\\Cart\\CartPanel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T06:22:00.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TagProduct.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\Components\\PopularProducts\\TagProduct.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Shared\\Components\\PopularProducts\\TagProduct.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\Components\\PopularProducts\\TagProduct.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Shared\\Components\\PopularProducts\\TagProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T06:22:25.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\Components\\MenuLoai\\Default.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Shared\\Components\\MenuLoai\\Default.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\Components\\MenuLoai\\Default.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Shared\\Components\\MenuLoai\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T06:23:01.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\HangHoa\\Index.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\HangHoa\\Index.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\HangHoa\\Index.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\HangHoa\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T10:29:33.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PaypalClient.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\PaypalClient.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Helpers\\PaypalClient.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Helpers\\PaypalClient.cs",
+              "RelativeToolTip": "CakeShop\\Helpers\\PaypalClient.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAzwNkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:54:09.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T21:09:19.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_DanhSachHangHoa.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_DanhSachHangHoa.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Shared\\_DanhSachHangHoa.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_DanhSachHangHoa.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Shared\\_DanhSachHangHoa.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T21:09:11.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:15:05.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_TimKiemPanel.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_TimKiemPanel.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Shared\\_TimKiemPanel.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_TimKiemPanel.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Shared\\_TimKiemPanel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T21:09:17.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_NoiDungTrangChu.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_NoiDungTrangChu.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Shared\\_NoiDungTrangChu.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_NoiDungTrangChu.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Shared\\_NoiDungTrangChu.cshtml",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAowFUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T06:24:23.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PageNotFound.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\PageNotFound.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Home\\PageNotFound.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\PageNotFound.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Home\\PageNotFound.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T21:09:00.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Guide.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Guide.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Home\\Guide.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Guide.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Home\\Guide.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:14:53.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Quality.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Quality.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Home\\Quality.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Quality.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Home\\Quality.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:15:07.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ThongBao.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\ThongBao.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Home\\ThongBao.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\ThongBao.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Home\\ThongBao.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:15:09.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Blog.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Blog.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Home\\Blog.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Blog.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Home\\Blog.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T10:30:23.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductItem.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\HangHoa\\ProductItem.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\HangHoa\\ProductItem.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\HangHoa\\ProductItem.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\HangHoa\\ProductItem.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T10:29:34.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\HangHoa\\Search.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\HangHoa\\Search.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\HangHoa\\Search.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\HangHoa\\Search.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T14:50:24.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T12:46:51.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\Success.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Cart\\Success.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\Success.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Cart\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T21:08:32.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAHMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T02:34:35.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "HistoryBill.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\HistoryBill.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Cart\\HistoryBill.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\HistoryBill.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Cart\\HistoryBill.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T02:34:36.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAO4BAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T08:52:47.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SendEmail.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\AdminNewsletter\\SendEmail.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\AdminNewsletter\\SendEmail.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\AdminNewsletter\\SendEmail.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\AdminNewsletter\\SendEmail.cshtml",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAEYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T09:52:00.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\AdminNewsletter\\Index.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\AdminNewsletter\\Index.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\AdminNewsletter\\Index.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\AdminNewsletter\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T09:50:54.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PaymentFail.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\PaymentFail.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Cart\\PaymentFail.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Cart\\PaymentFail.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Cart\\PaymentFail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T02:34:32.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "_Footer.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_Footer.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Shared\\_Footer.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Shared\\_Footer.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Shared\\_Footer.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:15:21.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "YeuThich.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\YeuThich.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Data\\YeuThich.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\YeuThich.cs",
+              "RelativeToolTip": "CakeShop\\Data\\YeuThich.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T15:04:14.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ChuDe.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\ChuDe.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Data\\ChuDe.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\ChuDe.cs",
+              "RelativeToolTip": "CakeShop\\Data\\ChuDe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T20:38:34.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Wishlist\\Index.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\Wishlist\\Index.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\Wishlist\\Index.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\Wishlist\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T15:12:38.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "VnPaymentResponseModel.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\VnPaymentResponseModel.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ModelsView\\VnPaymentResponseModel.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\VnPaymentResponseModel.cs",
+              "RelativeToolTip": "CakeShop\\ModelsView\\VnPaymentResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T05:38:12.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ThayDoiThongTinVM.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\ThayDoiThongTinVM.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ModelsView\\ThayDoiThongTinVM.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\ThayDoiThongTinVM.cs",
+              "RelativeToolTip": "CakeShop\\ModelsView\\ThayDoiThongTinVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T15:43:56.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "CartModel.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\CartModel.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ModelsView\\CartModel.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\CartModel.cs",
+              "RelativeToolTip": "CakeShop\\ModelsView\\CartModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:46:44.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\CartItem.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ModelsView\\CartItem.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\CartItem.cs",
+              "RelativeToolTip": "CakeShop\\ModelsView\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:46:33.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ModelsView\\RegisterVM.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\RegisterVM.cs",
+              "RelativeToolTip": "CakeShop\\ModelsView\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T15:44:02.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CheckoutVM.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\CheckoutVM.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ModelsView\\CheckoutVM.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\CheckoutVM.cs",
+              "RelativeToolTip": "CakeShop\\ModelsView\\CheckoutVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:46:42.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\LoginVM.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ModelsView\\LoginVM.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\LoginVM.cs",
+              "RelativeToolTip": "CakeShop\\ModelsView\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T14:46:47.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "MenuLoaiVM.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\MenuLoaiVM.cs",
+              "RelativeDocumentMoniker": "CakeShop\\ModelsView\\MenuLoaiVM.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\ModelsView\\MenuLoaiVM.cs",
+              "RelativeToolTip": "CakeShop\\ModelsView\\MenuLoaiVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T16:07:43.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "NewsletterSubscriber.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Models\\NewsletterSubscriber.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Models\\NewsletterSubscriber.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Models\\NewsletterSubscriber.cs",
+              "RelativeToolTip": "CakeShop\\Models\\NewsletterSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:43:38.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "20260103095918_AddNewsletterSubscriber.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Migrations\\20260103095918_AddNewsletterSubscriber.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Migrations\\20260103095918_AddNewsletterSubscriber.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Migrations\\20260103095918_AddNewsletterSubscriber.cs",
+              "RelativeToolTip": "CakeShop\\Migrations\\20260103095918_AddNewsletterSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T10:35:04.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "CakeShop\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T09:55:24.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "DangKy.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\KhachHang\\DangKy.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\KhachHang\\DangKy.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\KhachHang\\DangKy.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\KhachHang\\DangKy.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:19:36.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\KhachHang\\Profile.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Views\\KhachHang\\Profile.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Views\\KhachHang\\Profile.cshtml",
+              "RelativeToolTip": "CakeShop\\Views\\KhachHang\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-02T15:15:16.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IVnPayService.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Services\\IVnPayService.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Services\\IVnPayService.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Services\\IVnPayService.cs",
+              "RelativeToolTip": "CakeShop\\Services\\IVnPayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T05:38:16.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "VnPayService.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Services\\VnPayService.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Services\\VnPayService.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Services\\VnPayService.cs",
+              "RelativeToolTip": "CakeShop\\Services\\VnPayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T05:38:19.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\HoaDon.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Data\\HoaDon.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Data\\HoaDon.cs",
+              "RelativeToolTip": "CakeShop\\Data\\HoaDon.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:02:42.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.307\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.307\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAWwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-30T07:15:46.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\ChiTietHoadon\\Details.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Areas\\Admin\\Views\\ChiTietHoadon\\Details.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\ChiTietHoadon\\Details.cshtml",
+              "RelativeToolTip": "CakeShop\\Areas\\Admin\\Views\\ChiTietHoadon\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T12:56:28.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Areas\\Admin\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "CakeShop\\Areas\\Admin\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-21T10:36:14.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "CakeShop\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T12:57:19.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\Admin\\Profile.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Areas\\Admin\\Views\\Admin\\Profile.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\Admin\\Profile.cshtml",
+              "RelativeToolTip": "CakeShop\\Areas\\Admin\\Views\\Admin\\Profile.cshtml",
+              "ViewState": "AgIAAAoAAABAMzMzMzMrwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T12:56:05.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "AdminLoginVM.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Data\\AdminLoginVM.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Areas\\Admin\\Data\\AdminLoginVM.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Data\\AdminLoginVM.cs",
+              "RelativeToolTip": "CakeShop\\Areas\\Admin\\Data\\AdminLoginVM.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA0wA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T10:57:09.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ThongBao.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\Admin\\ThongBao.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Areas\\Admin\\Views\\Admin\\ThongBao.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\Admin\\ThongBao.cshtml",
+              "RelativeToolTip": "CakeShop\\Areas\\Admin\\Views\\Admin\\ThongBao.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T12:56:17.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CakeShop\\appsettings.Development.json",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\appsettings.Development.json",
+              "RelativeToolTip": "CakeShop\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-21T11:15:15.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\Admin\\Login.cshtml",
+              "RelativeDocumentMoniker": "CakeShop\\Areas\\Admin\\Views\\Admin\\Login.cshtml",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Views\\Admin\\Login.cshtml",
+              "RelativeToolTip": "CakeShop\\Areas\\Admin\\Views\\Admin\\Login.cshtml",
+              "ViewState": "AgIAAAYAAABQZmZmZmYkwBUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-21T10:36:18.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CakeShop\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "ToolTip": "E:\\CakeShop-20260322T065849Z-3-001\\CakeShop\\CakeShop\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "CakeShop\\Areas\\Admin\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T10:59:26.963Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 13,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
